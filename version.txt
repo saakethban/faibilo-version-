@@ -1,7 +1,7 @@
-version=2.0.1
-url=https://github.com/saakethban/faibilo-version-/releases/download/v1.1.2/FaibiloSetup.exe
-necessary=false
+version=2.0.2
+url=https://github.com/saakethban/faibilo-browser/actions/runs/49834145176/artifacts/17015764200
+necessary=true
 
-notes=Welcome to Faibilo v1.1.2! This update has improved the side bar and removed  some loading bugs and solved cloud flair verification issue.
+notes=Welcome to Faibilo v2.0.2! This update has improved the side bar and removed  some loading bugs and solved cloud flair verification issue.
 
 features:
